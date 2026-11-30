@@ -1,0 +1,78 @@
+:root:has(.mist-page),
+.mist-page {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+.mist-page {
+  background: #09080e;
+  position: relative;
+  isolation: isolate;
+}
+.mist-scroll {
+  height: 100vh;
+  height: 100dvh;
+  overflow: auto;
+  overscroll-behavior-y: none;
+  scroll-behavior: smooth;
+  scroll-padding-top: 30px;
+}
+.mist-page-start {
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+}
+.mist-scroll:has(.mist-page-start:target) {
+  scroll-behavior: auto;
+  scroll-padding-top: 0;
+}
+.stage-mist {
+  position: absolute;
+  inset: 0 0 auto;
+  /* Keep the mist canvas the same height as Safari's bars expand or collapse. */
+  height: 100vh;
+  height: 100lvh;
+  transform: translateZ(0);
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 15% 15%, #b86b2a12, transparent 32%),
+    radial-gradient(ellipse at 0% 31%, #301344, transparent 60%),
+    radial-gradient(ellipse at 100% 72%, #29113e, transparent 60%);
+}
+.stage-mist::before,
+.stage-mist::after {
+  content: "";
+  position: absolute;
+  inset: -48px -10%;
+  background: url("assets/home-stage-mist.webp") center top / max(100%, 950px) 100% no-repeat;
+  mix-blend-mode: screen;
+}
+.stage-mist::before {
+  background-image:
+    radial-gradient(ellipse at 18% 17%, #f4ae5366, #d1833738 14%, transparent 33%),
+    url("assets/home-stage-mist.webp");
+  background-position: center, center top;
+  background-size: 100% 100%, max(100%, 950px) 100%;
+  background-blend-mode: color;
+  opacity: .83;
+  filter: saturate(1.6) brightness(1.12);
+}
+.stage-mist::after {
+  background-position: 38% top;
+  mask-image: linear-gradient(transparent, #000 24%);
+  opacity: .54;
+  filter: saturate(1.8) brightness(1.2);
+}
+@media (max-width: 700px) {
+  .stage-mist::before { background-position: center, left top; }
+  .stage-mist::after { background-position: right top; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .stage-mist::before { animation: stage-mist-drift 22s ease-in-out -5.5s infinite; }
+  .stage-mist::after { animation: stage-mist-drift 31s ease-in-out -12s infinite reverse; }
+}
+@keyframes stage-mist-drift {
+  0%, 100% { transform: translate3d(-5%, 0, 0); }
+  50% { transform: translate3d(5%, 0, 0); }
+}
