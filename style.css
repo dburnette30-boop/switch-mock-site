@@ -27,7 +27,7 @@
 
 .member img[src="assets/paul-stage.jpeg"],.photo-gallery img[src="assets/paul-stage.jpeg"]{object-position:15% center}
 
-.photo-gallery .anniversary-poster{grid-column:1/-1;width:100%;max-width:800px;margin-inline:auto}.photo-gallery .anniversary-poster img{height:auto;aspect-ratio:auto;object-fit:contain}
+.photo-gallery .anniversary-poster,.photo-gallery .magazine-cover{grid-column:1/-1;width:100%;max-width:800px;margin-inline:auto}.photo-gallery .anniversary-poster img,.photo-gallery .magazine-cover img{height:auto;aspect-ratio:auto;object-fit:contain}
 
 .artist-biography{margin-top:64px;padding-top:40px;border-top:1px solid var(--line);max-width:950px}.artist-biography h2{font-size:clamp(36px,4vw,58px);line-height:1.15;letter-spacing:-1px;margin-bottom:26px}.artist-biography p{font-size:1.5rem;line-height:1.8;color:var(--muted);margin:0 0 24px}
 
