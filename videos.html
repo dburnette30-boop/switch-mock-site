@@ -55,4 +55,15 @@ body{background:#09080e;--lens-photo:url("data:image/webp;base64,UklGRqa4AQBXRUJ
   <figcaption>SWITCH featuring Ana · Live performance</figcaption>
 </figure>
 </section></main><footer><a class="wordmark" href="index.html"><img class="footer-band-logo" src="assets/switch-mistral-wordmark.png" alt="SWITCH"><span>featuring Ana</span></a><p>Brevard’s premier dance party band.</p></footer></div>
+<script>
+  // Starting one performance pauses any other performance.
+  const performanceVideos = document.querySelectorAll('.performance-video video');
+  performanceVideos.forEach(video => {
+    video.addEventListener('play', () => {
+      performanceVideos.forEach(other => {
+        if (other !== video && !other.paused) other.pause();
+      });
+    });
+  });
+</script>
 </body></html>
