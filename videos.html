@@ -55,4 +55,32 @@ body{background:#09080e;--lens-photo:url("data:image/webp;base64,UklGRqa4AQBXRUJ
   <figcaption>SWITCH featuring Ana · Live performance</figcaption>
 </figure>
 </section></main><footer><a class="wordmark" href="index.html"><img class="footer-band-logo" src="assets/switch-mistral-wordmark.png" alt="SWITCH"><span>featuring Ana</span></a><p>Brevard’s premier dance party band.</p></footer></div>
+<script>
+  // Keep the picture clean during playback; tapping the video pauses it
+  // and restores the native controls, including seek, volume and fullscreen.
+  document.querySelectorAll('.performance-video video').forEach(video => {
+    const showControls = () => {
+      video.controls = true;
+      video.removeAttribute('tabindex');
+      video.removeAttribute('aria-description');
+      video.style.cursor = '';
+    };
+    video.addEventListener('playing', () => {
+      video.controls = false;
+      video.tabIndex = 0;
+      video.setAttribute('aria-description', 'Tap or press Space or Enter to pause and show controls.');
+      video.style.cursor = 'pointer';
+    });
+    ['pause', 'ended', 'error'].forEach(event => video.addEventListener(event, showControls));
+    video.addEventListener('click', () => {
+      if (!video.controls && !video.paused) video.pause();
+    });
+    video.addEventListener('keydown', event => {
+      if (!video.controls && (event.key === ' ' || event.key === 'Enter')) {
+        event.preventDefault();
+        video.pause();
+      }
+    });
+  });
+</script>
 </body></html>
