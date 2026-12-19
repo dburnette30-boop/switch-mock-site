@@ -84,23 +84,8 @@ body{background:#09080e;--lens-photo:url("data:image/webp;base64,UklGRqa4AQBXRUJ
 .performance-video .vertical-video-frame video[poster*="acoustic"] {
   aspect-ratio: 512 / 910;
 }
-/* Use the document scroller and a single static backdrop on touch devices. */
+/* Use a single static backdrop on touch devices. */
 @media (any-pointer: coarse) {
-  html:has(.videos-page), .videos-page {
-    overflow: visible;
-    overscroll-behavior: auto;
-    scroll-behavior: auto;
-  }
-  .videos-page .mist-scroll {
-    height: auto;
-    min-height: 100vh;
-    overflow: visible;
-    overscroll-behavior: auto;
-    scroll-behavior: auto;
-  }
-  .videos-page .mist-page-start {
-    inset: 0 auto auto 0;
-  }
   .videos-page .stage-mist {
     transform: none;
     background:
