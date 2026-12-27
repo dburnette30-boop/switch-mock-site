@@ -105,17 +105,25 @@ body{background:#09080e;--lens-photo:url("data:image/webp;base64,UklGRqa4AQBXRUJ
 .video-active .stage-mist::after { animation-play-state: paused; }
 .video-retry { margin: 8px 0; text-align: center; color: #fff; font-size: 14px; }
 .video-retry[hidden] { display: none; }
-</style></head><body class="mist-page videos-page"><div class="stage-mist" aria-hidden="true"></div><div class="mist-scroll"><a class="skip" href="#main">Skip to content</a><header class="header"><a class="wordmark" href="/#top" aria-label="SWITCH featuring Ana home"><img class="header-band-logo" src="assets/switch-mistral-wordmark.png" alt="SWITCH"><span>featuring Ana</span></a><nav aria-label="Main navigation"><a href="/#band">The band</a><a href="band-bio.html#who-we-are">Band Bio</a><a href="videos.html#videos" aria-current="page">Videos</a><a href="photos.html#gallery">Gallery</a><a href="song-list.html#songs" class="nav-song-list"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="3"/><ellipse cx="18" cy="16" rx="3" ry="3"/></svg><span>Song List</span></a><a href="/#events">Events</a><a href="reviews.html#reviews">Reviews</a><a href="/#booking" class="nav-book">Book SWITCH</a></nav><span id="videos" class="mist-page-start" aria-hidden="true"></span></header><main id="main" class="inner-page"><section class="section"><div class="page-heading video-heading"><p class="eyebrow">Videos</p><h1 class="stage-heading">SWITCH on stage.</h1></div><figure class="performance-video"><video controls playsinline preload="none" poster="assets/switch-live-poster.jpg" aria-label="SWITCH featuring Ana performance video"><source data-src="assets/switch-live.mp4" type="video/mp4">Your browser does not support video playback. <a href="assets/switch-live.mp4">Download the video</a>.</video><figcaption>SWITCH featuring Ana · Live performance</figcaption></figure><figure class="performance-video">
+/* Keep the video page on normal document scrolling and eliminate competing animation layers. */
+:root:has(.videos-page), body.videos-page { overflow: visible; overscroll-behavior: auto; }
+.videos-page .mist-scroll { height: auto; overflow: visible; overscroll-behavior: auto; scroll-behavior: auto; }
+.videos-page .stage-mist { transform: none; background: linear-gradient(180deg,#09080e12,#09080ea6 72%,#09080e),url("assets/home-stage-mist.webp") center top / cover no-repeat,#09080e; }
+.videos-page .stage-mist::before,.videos-page .stage-mist::after { display:none; animation:none; }
+.video-retry { margin:8px 0; text-align:center; color:white; font-size:16px; }
+.video-retry[hidden] { display:none; }
+.video-retry button { margin:6px 8px; padding:8px 14px; border:1px solid #976bce; background:#6435a5; color:white; border-radius:6px; cursor:pointer; font:inherit; }
+</style></head><body class="mist-page videos-page"><div class="stage-mist" aria-hidden="true"></div><div class="mist-scroll"><a class="skip" href="#main">Skip to content</a><header class="header"><a class="wordmark" href="/#top" aria-label="SWITCH featuring Ana home"><img class="header-band-logo" src="assets/switch-mistral-wordmark.png" alt="SWITCH"><span>featuring Ana</span></a><nav aria-label="Main navigation"><a href="/#band">The band</a><a href="band-bio.html#who-we-are">Band Bio</a><a href="videos.html#videos" aria-current="page">Videos</a><a href="photos.html#gallery">Gallery</a><a href="song-list.html#songs" class="nav-song-list"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="3"/><ellipse cx="18" cy="16" rx="3" ry="3"/></svg><span>Song List</span></a><a href="/#events">Events</a><a href="reviews.html#reviews">Reviews</a><a href="/#booking" class="nav-book">Book SWITCH</a></nav><span id="videos" class="mist-page-start" aria-hidden="true"></span></header><main id="main" class="inner-page"><section class="section"><div class="page-heading video-heading"><p class="eyebrow">Videos</p><h1 class="stage-heading">SWITCH on stage.</h1></div><figure class="performance-video"><video controls playsinline preload="none" poster="assets/switch-live-poster.jpg" aria-label="SWITCH featuring Ana performance video"><source data-src="assets/switch-live.mp4?v=stream-1" type="video/mp4">Your browser does not support video playback. <a href="assets/switch-live.mp4">Download the video</a>.</video><figcaption>SWITCH featuring Ana · Live performance</figcaption></figure><figure class="performance-video">
   <video controls playsinline preload="none" poster="assets/switch-live-2895-poster.jpg" aria-label="SWITCH featuring Ana live performance">
-    <source data-src="assets/switch-live-2895.mp4" type="video/mp4">
+    <source data-src="assets/switch-live-2895.mp4?v=stream-1" type="video/mp4">
     Your browser does not support video playback. <a href="assets/switch-live-2895.mp4">Download the video</a>.
   </video>
   <figcaption>SWITCH featuring Ana · Live performance</figcaption>
 </figure>
-<figure class="performance-video"><video controls playsinline preload="none" poster="assets/switch-live-fire-poster.jpg" aria-label="SWITCH featuring Ana live performance with fire dancing"><source data-src="assets/switch-live-fire.mp4" type="video/mp4">Your browser does not support video playback. <a href="assets/switch-live-fire.mp4">Download the video</a>.</video><figcaption>SWITCH featuring Ana · Live performance with fire dancing</figcaption></figure><figure class="performance-video"><div class="vertical-video-frame"><video controls playsinline preload="none" poster="assets/switch-live-october-poster.jpg" aria-label="SWITCH featuring Ana live performance"><source data-src="assets/switch-live-october.mp4" type="video/mp4">Your browser does not support video playback. <a href="assets/switch-live-october.mp4">Download the video</a>.</video></div><figcaption>SWITCH featuring Ana · Live performance</figcaption></figure><figure class="performance-video"><div class="vertical-video-frame"><video controls playsinline preload="none" poster="assets/switch-acoustic-poster.jpg" aria-label="Switch intimate acoustic show"><source data-src="assets/switch-acoustic.mp4" type="video/mp4">Your browser does not support video playback. <a href="assets/switch-acoustic.mp4">Download the video</a>.</video></div><figcaption>We can also bring you an intimate acoustic show</figcaption></figure>
+<figure class="performance-video"><video controls playsinline preload="none" poster="assets/switch-live-fire-poster.jpg" aria-label="SWITCH featuring Ana live performance with fire dancing"><source data-src="assets/switch-live-fire.mp4?v=stream-1" type="video/mp4">Your browser does not support video playback. <a href="assets/switch-live-fire.mp4">Download the video</a>.</video><figcaption>SWITCH featuring Ana · Live performance with fire dancing</figcaption></figure><figure class="performance-video"><div class="vertical-video-frame"><video controls playsinline preload="none" poster="assets/switch-live-october-poster.jpg" aria-label="SWITCH featuring Ana live performance"><source data-src="assets/switch-live-october.mp4?v=stream-1" type="video/mp4">Your browser does not support video playback. <a href="assets/switch-live-october.mp4">Download the video</a>.</video></div><figcaption>SWITCH featuring Ana · Live performance</figcaption></figure><figure class="performance-video"><div class="vertical-video-frame"><video controls playsinline preload="none" poster="assets/switch-acoustic-poster.jpg" aria-label="Switch intimate acoustic show"><source data-src="assets/switch-acoustic.mp4" type="video/mp4">Your browser does not support video playback. <a href="assets/switch-acoustic.mp4">Download the video</a>.</video></div><figcaption>We can also bring you an intimate acoustic show</figcaption></figure>
 <figure class="performance-video">
   <video controls playsinline preload="none" poster="assets/switch-live-2897-poster.jpg" aria-label="SWITCH featuring Ana live performance">
-    <source data-src="assets/switch-live-2897.mp4" type="video/mp4">
+    <source data-src="assets/switch-live-2897.mp4?v=stream-1" type="video/mp4">
     Your browser does not support video playback. <a href="assets/switch-live-2897.mp4">Download the video</a>.
   </video>
   <figcaption>SWITCH featuring Ana · Live performance</figcaption>
@@ -132,26 +140,46 @@ body{background:#09080e;--lens-photo:url("data:image/webp;base64,UklGRqa4AQBXRUJ
 (() => {
   let active = null;
   let generation = 0;
-
   function release(entry) {
     entry.video.pause();
     entry.video.removeAttribute('src');
-    // Release the old decoder and network request before starting another clip.
     entry.video.load();
     entry.video.controls = false;
     entry.button.hidden = false;
     entry.status.hidden = true;
+    entry.resumeAt = 0;
   }
-
-  function failed(entry, request) {
+  function start(entry, retry = false) {
+    const previous = active;
+    const request = ++generation;
+    const resumeAt = retry ? entry.resumeAt : 0;
+    active = entry;
+    if (previous && previous !== entry) release(previous);
+    entry.status.hidden = true;
+    entry.button.hidden = true;
+    entry.video.controls = true;
+    entry.lastTime = resumeAt;
+    entry.lastProgress = performance.now();
+    entry.video.src = entry.url;
+    if (resumeAt > 0) {
+      entry.video.addEventListener('loadedmetadata', () => {
+        if (active !== entry || generation !== request) return;
+        entry.video.currentTime = Math.min(resumeAt, Math.max(0, entry.video.duration - 0.1));
+      }, { once: true });
+    }
+    try {
+      const playback = entry.video.play();
+      if (playback && typeof playback.catch === 'function') {
+        playback.catch(() => showRetry(entry, request, 'Playback could not start.'));
+      }
+    } catch (_) { showRetry(entry, request, 'Playback could not start.'); }
+  }
+  function showRetry(entry, request, message) {
     if (active !== entry || generation !== request) return;
-    active = null;
-    ++generation;
-    release(entry);
-    document.body.classList.remove('video-active');
+    entry.resumeAt = Number.isFinite(entry.video.currentTime) ? entry.video.currentTime : 0;
+    entry.label.textContent = message;
     entry.status.hidden = false;
   }
-
   document.querySelectorAll('.performance-video video').forEach((video, index) => {
     const source = video.querySelector('source');
     const url = source.dataset.src;
@@ -159,7 +187,6 @@ body{background:#09080e;--lens-photo:url("data:image/webp;base64,UklGRqa4AQBXRUJ
     video.controls = false;
     video.preload = 'none';
     video.playsInline = true;
-
     let frame = video.parentElement;
     if (!frame.classList.contains('vertical-video-frame')) {
       frame = document.createElement('div');
@@ -173,46 +200,47 @@ body{background:#09080e;--lens-photo:url("data:image/webp;base64,UklGRqa4AQBXRUJ
     button.setAttribute('aria-label', 'Play performance ' + (index + 1));
     button.innerHTML = '<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M8 4v16l13-8z"/></svg>';
     frame.append(button);
-    const status = document.createElement('p');
+    const status = document.createElement('div');
     status.className = 'video-retry';
-    status.setAttribute('role', 'status');
     status.hidden = true;
-    status.textContent = 'Could not start this video. Tap play to try again.';
+    const label = document.createElement('span');
+    label.setAttribute('role', 'status');
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.textContent = 'Resume video';
+    status.append(label, retry);
     frame.after(status);
-    const entry = { video, button, status };
-
-    button.addEventListener('click', () => {
-      const request = ++generation;
-      const previous = active;
-      // Invalidate old event callbacks before releasing the previous video.
-      active = entry;
-      if (previous && previous !== entry) release(previous);
-      status.hidden = true;
-      button.hidden = true;
-      video.controls = true;
-      video.src = url;
-      document.body.classList.add('video-active');
-      // Start directly inside the user's tap; leave all controls to the browser.
-      try {
-        const playback = video.play();
-        if (playback && typeof playback.catch === 'function') {
-          playback.catch(() => failed(entry, request));
-        }
-      } catch (_) {
-        failed(entry, request);
-      }
-    });
-
+    const entry = { video, button, status, label, url, resumeAt: 0, lastTime: 0, lastProgress: 0 };
+    button.addEventListener('click', () => start(entry));
+    retry.addEventListener('click', () => start(entry, true));
     video.addEventListener('error', () => {
-      if (active === entry && video.error) failed(entry, generation);
+      if (active === entry && video.error) showRetry(entry, generation, 'Playback was interrupted.');
     });
-    video.addEventListener('play', () => {
-      if (active === entry) document.body.classList.add('video-active');
+    video.addEventListener('playing', () => {
+      if (active !== entry) return;
+      entry.lastProgress = performance.now();
+      entry.lastTime = video.currentTime;
+      status.hidden = true;
     });
-    ['pause', 'ended'].forEach(event => video.addEventListener(event, () => {
-      if (active === entry && video.paused) document.body.classList.remove('video-active');
+    video.addEventListener('timeupdate', () => {
+      if (active !== entry || Math.abs(video.currentTime - entry.lastTime) < 0.05) return;
+      entry.lastTime = video.currentTime;
+      entry.lastProgress = performance.now();
+      status.hidden = true;
+    });
+    ['play', 'seeked'].forEach(name => video.addEventListener(name, () => {
+      if (active === entry) entry.lastProgress = performance.now();
     }));
+    video.addEventListener('ended', () => { status.hidden = true; });
   });
+  // Detect a stalled media clock; offer a deliberate retry instead of repeatedly
+  // resetting the video automatically (which can make iOS playback less stable).
+  setInterval(() => {
+    if (!active || document.hidden || active.video.paused || active.video.ended || active.video.seeking) return;
+    if (performance.now() - active.lastProgress > 6500 && active.status.hidden) {
+      showRetry(active, generation, 'Playback is taking longer than expected.');
+    }
+  }, 1000);
 })();
 </script>
 </body></html>
